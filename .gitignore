@@ -4,6 +4,12 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+*.class
+*.jar
+.idea/
+*.iml
+application.properties
+
 ### STS ###
 .apt_generated
 .classpath
