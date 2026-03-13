@@ -277,7 +277,7 @@ refresh_tokens  — id, token, expiryDate, user_id
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the [VIT License](LICENSE).
 
 ---
 
